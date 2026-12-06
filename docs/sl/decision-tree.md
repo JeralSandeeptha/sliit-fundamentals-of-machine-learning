@@ -46,6 +46,10 @@ We need to get the `lowest entrophy score` tree
 
 <br/>
 
+$$H(S) = -p_{\text{yes}} \log_2(p_{\text{yes}}) - p_{\text{no}} \log_2(p_{\text{no}})$$
+
+<br/>
+
 ## Example
 
 [View Example](../../python/decision-tree/DT.ipynb)
