@@ -2,6 +2,8 @@
 
 ![Image](../../images/ml-algo-types.gif)
 
+![Image](../../images/ml-types-01.png)
+
 ---
 
 - [Supervised Learning](./sl.md)
